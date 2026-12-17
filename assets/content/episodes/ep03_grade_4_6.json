@@ -1,0 +1,232 @@
+{
+  "episodeId": "ep03",
+  "gradeTrack": "grade_4_6",
+  "title": "Perpustakaan Sekolah",
+  "summary": "Bima dituduh merusak buku ensiklopedia hingga dijauhi saat tugas kelompok di perpustakaan. Anak berlatih memeriksa petunjuk fakta dan mengambil peran Upstander.",
+  "schemaVersion": 2,
+  "contentVersion": 1,
+  "approvalStatus": "draft",
+  "startNodeId": "ep03_g46_intro",
+  "learningObjectives": [
+    "LO-01",
+    "LO-03",
+    "LO-04",
+    "LO-06",
+    "LO-07",
+    "LO-08"
+  ],
+  "nodes": [
+    {
+      "nodeId": "ep03_g46_intro",
+      "type": "intro",
+      "title": "Tugas Kelompok di Perpustakaan",
+      "objectiveSummary": "Mengenali dampak tuduhan tanpa bukti dan mempraktikkan langkah Upstander yang tenang dan adil.",
+      "speaker": "Narator",
+      "text": "Sore itu perpustakaan sekolah terasa sejuk dengan cahaya matahari yang masuk lewat jendela kayu. Beberapa siswa berkumpul di meja baca untuk mencari bahan tugas kelompok, sementara Bu Sari sedang mendata buku di dekat rak sudut. Kamu, Lala, dan Bima ikut memilih buku ensiklopedia.",
+      "assetId": "bg_perpustakaan",
+      "nextNodeId": "ep03_g46_story_setup"
+    },
+    {
+      "nodeId": "ep03_g46_story_setup",
+      "type": "story",
+      "speaker": "Bima",
+      "text": "Bima mengambil sebuah buku ensiklopedia alam dari rak lalu membukanya hati-hati di meja baca. Saat membuka halaman tengah, terlihat ada satu lembar yang tepinya sudah sobek dan menguning. \"Eh, halamannya sudah sobek ya, aku mau beri tahu Bu Sari dulu,\" gumam Bima pelan.",
+      "assetId": "bg_perpustakaan",
+      "characters": [
+        "bima",
+        "lala"
+      ],
+      "nextNodeId": "ep03_g46_story_conflict"
+    },
+    {
+      "nodeId": "ep03_g46_story_conflict",
+      "type": "story",
+      "speaker": "Riko",
+      "text": "Riko yang lewat di samping meja langsung melihat halaman sobek itu dan berbisik keras kepada anak-anak lain, \"Lihat tuh, Bima merobek buku perpustakaan! Jangan satu kelompok sama dia nanti buku tugas kita ikut rusak.\" Beberapa teman langsung saling pandang dengan ragu lalu menggeser kursi menjauh dari Bima.",
+      "assetId": "bg_perpustakaan",
+      "characters": [
+        "riko",
+        "bima"
+      ],
+      "nextNodeId": "ep03_g46_clue"
+    },
+    {
+      "nodeId": "ep03_g46_clue",
+      "type": "clue_hunt",
+      "prompt": "Suasana meja baca langsung menjadi tegang karena tuduhan yang menyebar cepat. Amati sekeliling perpustakaan dan temukan 3 petunjuk fakta serta tanda ketidaknyamanan Bima.",
+      "assetId": "bg_perpustakaan",
+      "clues": [
+        {
+          "id": "clue_lipatan_lama",
+          "label": "Tepi halaman sobek sudah kusam",
+          "zoneKey": "book_table",
+          "detailText": "Bagian kertas yang sobek sudah terlipat dan menguning lama, tanda kerusakan itu terjadi jauh sebelum Bima membukanya."
+        },
+        {
+          "id": "clue_ekspresi_bima",
+          "label": "Bima menunduk memeluk buku catatan",
+          "zoneKey": "bima_face",
+          "detailText": "Wajah Bima tampak murung dan cemas karena dituduh di depan teman sekelompoknya."
+        },
+        {
+          "id": "clue_kursi_menjauh",
+          "label": "Kursi teman bergeser menjauh",
+          "zoneKey": "reading_group",
+          "detailText": "Beberapa anak ragu mendengar bisikan Riko sehingga perlahan menjauh dan membiarkan Bima duduk sendirian."
+        }
+      ],
+      "requiredCluesCount": 3,
+      "meterResultLabel": "Petunjuk Fakta dan Empati Terkumpul",
+      "learningObjectives": [
+        "LO-03"
+      ],
+      "nextNodeId": "ep03_g46_choice"
+    },
+    {
+      "nodeId": "ep03_g46_choice",
+      "type": "choice",
+      "prompt": "Kamu dan Lala mengetahui Bima baru saja membuka buku itu dengan hati-hati. Sebagai Upstander di perpustakaan, langkah aman dan adil apa yang kamu pilih?",
+      "assetId": "bg_perpustakaan",
+      "choices": [
+        {
+          "choiceId": "a",
+          "label": "Luruskan dengan fakta secara tenang: \"Aku lihat Bima baru buka bukunya, sobekannya sudah lama. Yuk, tetap satu kelompok dengan Bima!\"",
+          "consequenceNodeId": "ep03_g46_consequence",
+          "setFlags": [
+            "upstander_fakta"
+          ]
+        },
+        {
+          "choiceId": "b",
+          "label": "Ingatkan Riko dengan suara pelan dan tegas: \"Riko, jangan menyebar tuduhan tanpa memeriksa dulu. Itu bisa menyakiti Bima.\"",
+          "consequenceNodeId": "ep03_g46_consequence",
+          "setFlags": [
+            "upstander_tegur"
+          ]
+        },
+        {
+          "choiceId": "c",
+          "label": "Dampingi Bima agar tidak sendirian, lalu ajak melaporkan kondisi buku itu bersama kepada Bu Sari",
+          "consequenceNodeId": "ep03_g46_consequence",
+          "setFlags": [
+            "upstander_bu_sari"
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "ep03_g46_consequence",
+      "type": "consequence",
+      "speaker": "Narator",
+      "text": "Langkahmu yang tenang membuat suasana di meja baca kembali jernih. Teman-teman mulai melihat keadaan secara objektif, Riko tampak terkejut lalu meredakan suaranya, dan Bima merasa lega karena tidak lagi sendirian.",
+      "assetId": "bg_perpustakaan",
+      "feedbackNodeId": "ep03_g46_feedback",
+      "variants": [
+        {
+          "showIf": {
+            "flag": "upstander_fakta",
+            "value": true
+          },
+          "text": "Penjelasanmu yang tenang langsung membuat teman-teman menengok lipatan kertas yang memang sudah usang. Riko tampak terkejut dan menyadari ia terlalu cepat menuduh, lalu pelan meminta maaf kepada Bima. Teman lain pun kembali menggeser kursinya mendekat ke Bima."
+        },
+        {
+          "showIf": {
+            "flag": "upstander_tegur",
+            "value": true
+          },
+          "text": "Riko terkejut mendengar teguranmu yang sopan dan tidak membalas mengejek. Ia berhenti berbisik lalu memperhatikan kondisi buku itu lebih dekat. Suasana kelompok kembali tenang dan Bima tersenyum lega karena ada yang berani membelanya."
+        },
+        {
+          "showIf": {
+            "flag": "upstander_bu_sari",
+            "value": true
+          },
+          "text": "Kamu dan Lala langsung menemani Bima menghampiri Bu Sari. Setelah memeriksa kertas yang menguning, Bu Sari menjelaskan dengan ramah di depan kelompok bahwa sobekan itu memang bekas lama. Riko tampak terkejut lalu mengangguk mengerti tanpa merasa dipermalukan."
+        }
+      ]
+    },
+    {
+      "nodeId": "ep03_g46_feedback",
+      "type": "feedback",
+      "title": "Adil Sebelum Menilai Teman",
+      "message": "Bu Sari mengajak kalian berdiskusi singkat dengan suara lembut. Menyebarkan tuduhan tanpa memeriksa fakta bisa membuat teman dikucilkan dan merasa terluka. Satu suara yang jujur dan tenang mampu menghentikan rumor sekaligus menjaga suasana belajar tetap aman bagi semua.",
+      "safeAction": "Periksa fakta sebelum percaya rumor, rangkul teman yang dituduh, atau ajak guru membantu meluruskan keadaan.",
+      "tone": "reflective",
+      "learningObjectives": [
+        "LO-06",
+        "LO-07"
+      ],
+      "nextNodeId": "ep03_g46_reflection",
+      "variants": [
+        {
+          "showIf": {
+            "flag": "upstander_fakta",
+            "value": true
+          },
+          "text": "Bu Sari tersenyum menghargai. \"Menyampaikan fakta yang kamu lihat secara tenang adalah jurus Upstander yang sangat efektif. Saat fakta dijelaskan tanpa marah, rumor langsung berhenti dan Riko pun bisa belajar lebih berhati-hati.\""
+        },
+        {
+          "showIf": {
+            "flag": "upstander_tegur",
+            "value": true
+          },
+          "text": "Bu Sari mengangguk ramah. \"Mengingatkan teman dengan suara pelan di perpustakaan agar tidak terburu-buru menuduh menunjukkan keberanian sekaligus sikap saling menghormati.\""
+        },
+        {
+          "showIf": {
+            "flag": "upstander_bu_sari",
+            "value": true
+          },
+          "text": "Bu Sari tersenyum menenangkan. \"Mendampingi Bima terlebih dulu menunjukkan bahwa ia berharga. Melibatkan guru untuk meluruskan keadaan juga membantu menyelesaikan persoalan secara adil bagi Bima maupun Riko.\""
+        }
+      ]
+    },
+    {
+      "nodeId": "ep03_g46_reflection",
+      "type": "reflection",
+      "prompt": "Jika suatu hari kamu mendengar rumor atau tuduhan sepihak terhadap teman di sekolah, langkah Upstander mana yang paling nyaman kamu lakukan?",
+      "required": true,
+      "options": [
+        {
+          "optionId": "a",
+          "label": "Menyampaikan fakta yang aku ketahui dengan tenang agar teman lain tidak ikut menjauh"
+        },
+        {
+          "optionId": "b",
+          "label": "Menolak ikut menyebarkan rumor dan mengingatkan teman agar memeriksa keadaan dulu"
+        },
+        {
+          "optionId": "c",
+          "label": "Menemani teman yang dituduh lalu meminta bantuan guru untuk meluruskan situasi"
+        }
+      ],
+      "acknowledgementMessage": "Refleksimu sangat bermakna. Memilih tidak ikut menyebarkan tuduhan dan berdiri bersama teman dengan cara aman adalah bentuk keberanian yang membuat sekolah nyaman bagi semua orang.",
+      "learningObjectives": [
+        "LO-07",
+        "LO-08"
+      ],
+      "nextNodeId": "ep03_g46_ending"
+    },
+    {
+      "nodeId": "ep03_g46_ending",
+      "type": "ending",
+      "title": "Penjaga Keadilan di Perpustakaan",
+      "summaryPoints": [
+        "Menyebarkan tuduhan atau rumor tanpa memeriksa fakta dapat memicu pengucilan di kelompok.",
+        "Mengamati petunjuk secara teliti membantu kita bersikap adil dan tidak tergesa-gesa menilai teman.",
+        "Langkah Upstander yang tenang dapat meluruskan situasi tanpa mempermalukan siapa pun."
+      ],
+      "helpExampleSentence": "Bu Sari, buku ensiklopedia ini sobekannya sudah lama, tetapi Bima sedang dituduh teman-teman. Tolong bantu kami meluruskannya ya, Bu.",
+      "rewardId": "sticker_lampu_belajar",
+      "rewardTitle": "Stiker Lampu Belajar",
+      "learningObjectives": [
+        "LO-01",
+        "LO-03",
+        "LO-04",
+        "LO-06",
+        "LO-07",
+        "LO-08"
+      ]
+    }
+  ]
+}

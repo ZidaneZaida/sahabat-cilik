@@ -1,0 +1,35 @@
+{
+    "name": "Sahabat Cilik — Petualangan Empati Anak SD",
+    "short_name": "Sahabat Cilik",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#FFFBF2",
+    "theme_color": "#165BAA",
+    "description": "Game cerita interaktif 100% offline untuk anak SD kelas 1–6 belajar empati, mengenali perilaku yang menyakiti, dan melatih langkah aman meminta bantuan orang dewasa tepercaya.",
+    "orientation": "any",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}

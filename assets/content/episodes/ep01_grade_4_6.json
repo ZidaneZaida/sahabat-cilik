@@ -1,0 +1,292 @@
+{
+  "episodeId": "ep01",
+  "gradeTrack": "grade_4_6",
+  "title": "Apa yang Terjadi pada Bima?",
+  "summary": "Misi Detektif Sosial: cek petunjuk candaan vs menyakiti dan pilih langkah aman untuk Bima.",
+  "contentVersion": 2,
+  "approvalStatus": "review",
+  "startNodeId": "ep01_g46_intro",
+  "learningObjectives": [
+    "LO-01",
+    "LO-02",
+    "LO-03",
+    "LO-04",
+    "LO-05",
+    "LO-08"
+  ],
+  "nodes": [
+    {
+      "nodeId": "ep01_g46_intro",
+      "type": "intro",
+      "title": "Misi Detektif Sosial: Ada Apa dengan Bima?",
+      "objectiveSummary": "Cek apakah ini cuma bercanda atau sudah menyakiti, lalu pilih langkah paling aman.",
+      "speaker": "Lala",
+      "activeSpeaker": "lala",
+      "heartWeather": "partly_sunny",
+      "text": "Cuma bercanda atau sudah menyakiti? Yuk amati kejadian di halaman sekolah hari ini!",
+      "assetId": "bg_school_yard",
+      "nextNodeId": "ep01_g46_sc01"
+    },
+    {
+      "nodeId": "ep01_g46_sc01",
+      "type": "story",
+      "speaker": "Narator",
+      "activeSpeaker": "riko",
+      "heartWeather": "rainy",
+      "text": "Sudah 3 kali minggu ini Riko memanggil Bima dengan julukan menyakitkan di depan teman-teman. Bima bilang tidak suka, tapi Riko bilang, \"Cuma bercanda!\"",
+      "assetId": "bg_school_yard",
+      "characters": ["bima", "riko", "lala", "dito"],
+      "nextNodeId": "ep01_g46_cl01"
+    },
+    {
+      "nodeId": "ep01_g46_cl01",
+      "type": "clue_hunt",
+      "prompt": "Ketuk 3 petunjuk di layar untuk mengecek apakah ini candaan biasa!",
+      "activeSpeaker": "lala",
+      "heartWeather": "rainy",
+      "assetId": "bg_school_yard",
+      "clues": [
+        {
+          "id": "clue_face",
+          "label": "Wajah Bima murung & menunduk",
+          "zoneKey": "bima_face",
+          "detailText": "Bima tidak ikut tertawa dan justru menjauh dari teman-teman."
+        },
+        {
+          "id": "clue_repeat",
+          "label": "Sudah diulang 3 kali minggu ini",
+          "zoneKey": "calendar_repeat",
+          "detailText": "Bima sudah bilang tidak suka, tetapi Riko tetap mengulanginya."
+        },
+        {
+          "id": "clue_crowd",
+          "label": "Teman lain ikut menertawakan",
+          "zoneKey": "crowd_laugh",
+          "detailText": "Tawa ramai di sekitar membuat Bima merasa makin terpojok."
+        }
+      ],
+      "requiredCluesCount": 3,
+      "meterResultLabel": "Bukan candaan! Ini sudah berulang dan membuat Bima terpojok.",
+      "learningObjectives": ["LO-01", "LO-02", "LO-03"],
+      "nextNodeId": "ep01_g46_sc02"
+    },
+    {
+      "nodeId": "ep01_g46_sc02",
+      "type": "story",
+      "speaker": "Dito",
+      "activeSpeaker": "dito",
+      "heartWeather": "cloudy",
+      "text": "Di koridor, Dito berbisik: \"Diam aja atau ikut ketawa deh, biar kita nggak kena juga.\" Lala mengajakmu mencari cara aman.",
+      "assetId": "bg_school_corridor",
+      "characters": ["bima", "riko", "dito", "lala"],
+      "nextNodeId": "ep01_g46_ch01"
+    },
+    {
+      "nodeId": "ep01_g46_ch01",
+      "type": "choice",
+      "speaker": "Lala",
+      "activeSpeaker": "lala",
+      "heartWeather": "cloudy",
+      "prompt": "Situasi lagi ramai. Langkah aman mana yang kamu pilih?",
+      "assetId": "bg_school_corridor",
+      "choices": [
+        {
+          "choiceId": "a",
+          "label": "Ikut tertawa",
+          "consequenceNodeId": "ep01_g46_con01_a"
+        },
+        {
+          "choiceId": "b",
+          "label": "Marahi Riko di depan semua",
+          "consequenceNodeId": "ep01_g46_con01_b"
+        },
+        {
+          "choiceId": "c",
+          "label": "Diam karena takut, lalu lapor setelah aman",
+          "consequenceNodeId": "ep01_g46_con01_c"
+        },
+        {
+          "choiceId": "d",
+          "label": "Temani Bima saat reda & lapor Bu Sari",
+          "consequenceNodeId": "ep01_g46_con01_d"
+        }
+      ]
+    },
+    {
+      "nodeId": "ep01_g46_con01_a",
+      "type": "consequence",
+      "speaker": "Narator",
+      "activeSpeaker": "riko",
+      "heartWeather": "rainy",
+      "text": "Riko merasa makin didukung saat mendengar tawa, sementara Bima mundur sendirian.",
+      "assetId": "bg_school_corridor",
+      "feedbackNodeId": "ep01_g46_fb01_a"
+    },
+    {
+      "nodeId": "ep01_g46_fb01_a",
+      "type": "feedback",
+      "tone": "reflective",
+      "isIntentionalRewind": true,
+      "allowCycle": true,
+      "activeSpeaker": "lala",
+      "heartWeather": "rainy",
+      "assetId": "bg_school_corridor",
+      "title": "Yuk Putar Ulang Momen!",
+      "message": "Tawa kita bikin Riko merasa didukung. Yuk putar ulang momen dan pilih langkah aman!",
+      "safeAction": "Jangan ikut menertawakan; menjauh dan cari bantuan orang dewasa.",
+      "learningObjectives": ["LO-04", "LO-08"],
+      "nextNodeId": "ep01_g46_ch01"
+    },
+    {
+      "nodeId": "ep01_g46_con01_b",
+      "type": "consequence",
+      "speaker": "Lala",
+      "activeSpeaker": "riko",
+      "heartWeather": "rainy",
+      "text": "Riko membalas dengan suara keras dan koridor jadi tegang. Lala segera mengajakmu mundur.",
+      "assetId": "bg_school_corridor",
+      "feedbackNodeId": "ep01_g46_fb01_b"
+    },
+    {
+      "nodeId": "ep01_g46_fb01_b",
+      "type": "feedback",
+      "tone": "reflective",
+      "isIntentionalRewind": true,
+      "allowCycle": true,
+      "activeSpeaker": "lala",
+      "heartWeather": "rainy",
+      "assetId": "bg_school_corridor",
+      "title": "Niat Baik, Pilih Cara Aman!",
+      "message": "Niatmu membela itu baik, tapi ribut di tempat ramai bisa bikin kamu ikut tidak aman. Yuk putar ulang momen!",
+      "safeAction": "Hindari bertengkar di keramaian; utamakan keselamatan lalu libatkan guru.",
+      "learningObjectives": ["LO-04", "LO-08"],
+      "nextNodeId": "ep01_g46_ch01"
+    },
+    {
+      "nodeId": "ep01_g46_con01_c",
+      "type": "consequence",
+      "speaker": "Lala",
+      "activeSpeaker": "lala",
+      "heartWeather": "partly_sunny",
+      "text": "Setelah koridor sepi, Lala menyapamu. \"Wajar kok kalau sempat takut. Yuk kita lapor ke Bu Sari bareng!\"",
+      "assetId": "bg_school_corridor",
+      "feedbackNodeId": "ep01_g46_fb01_c"
+    },
+    {
+      "nodeId": "ep01_g46_fb01_c",
+      "type": "feedback",
+      "tone": "supportive",
+      "activeSpeaker": "lala",
+      "heartWeather": "partly_sunny",
+      "assetId": "bg_school_corridor",
+      "title": "Wajar Merasa Takut, Tetap Bisa Bantu!",
+      "message": "Kamu menjaga diri tetap aman dan tetap peduli dengan melapor ke guru saat suasana tenang.",
+      "safeAction": "Utamakan keselamatan diri, lalu ceritakan ke guru saat situasi aman.",
+      "learningObjectives": ["LO-04", "LO-05", "LO-08"],
+      "nextNodeId": "ep01_g46_sb01"
+    },
+    {
+      "nodeId": "ep01_g46_con01_d",
+      "type": "consequence",
+      "speaker": "Lala",
+      "activeSpeaker": "bima",
+      "heartWeather": "partly_sunny",
+      "text": "Saat suasana mereda, kamu dan Lala menemani Bima. Bima tampak lebih lega lalu kalian menuju Ruang Guru.",
+      "assetId": "bg_school_corridor",
+      "feedbackNodeId": "ep01_g46_fb01_d"
+    },
+    {
+      "nodeId": "ep01_g46_fb01_d",
+      "type": "feedback",
+      "tone": "supportive",
+      "activeSpeaker": "lala",
+      "heartWeather": "partly_sunny",
+      "assetId": "bg_school_corridor",
+      "title": "Langkah Tepat Pembela Aman!",
+      "message": "Keren! Kamu menemani Bima tanpa memperkeruh suasana dan siap melapor ke Bu Sari.",
+      "safeAction": "Dampingi teman saat aman dan libatkan orang dewasa tepercaya.",
+      "learningObjectives": ["LO-04", "LO-05", "LO-08"],
+      "nextNodeId": "ep01_g46_sb01"
+    },
+    {
+      "nodeId": "ep01_g46_sb01",
+      "type": "sentence_builder",
+      "prompt": "Rakit 3 balok kalimat berani untuk melapor ke Bu Sari!",
+      "targetCharacterId": "bu_sari",
+      "activeSpeaker": "bu_sari",
+      "heartWeather": "partly_sunny",
+      "assetId": "bg_teacher_room",
+      "blocks": [
+        {
+          "id": "blk_1",
+          "text": "Bu Sari, boleh bicara sebentar?",
+          "orderIndex": 0
+        },
+        {
+          "id": "blk_2",
+          "text": "Bima sudah sering diejek",
+          "orderIndex": 1
+        },
+        {
+          "id": "blk_3",
+          "text": "Aku ingin minta bantuan Ibu",
+          "orderIndex": 2
+        }
+      ],
+      "completedSentence": "Bu Sari, boleh bicara sebentar? Bima sudah sering diejek. Aku ingin minta bantuan Ibu.",
+      "adultReply": "Terima kasih sudah peduli dan melapor dengan tenang! Ibu akan segera membantu Bima dan menangani ini dengan adil.",
+      "learningObjectives": ["LO-05", "LO-08"],
+      "nextNodeId": "ep01_g46_ref01"
+    },
+    {
+      "nodeId": "ep01_g46_ref01",
+      "type": "reflection",
+      "activeSpeaker": "bu_sari",
+      "heartWeather": "rainbow",
+      "assetId": "bg_teacher_room",
+      "prompt": "Langkah aman yang bisa kamu pilih saat melihat teman terus diejek di sekolah adalah...",
+      "required": true,
+      "options": [
+        {
+          "optionId": "safe_defender_all",
+          "label": "Tidak ikut tertawa, temani saat aman, dan lapor ke guru atau orang tua"
+        },
+        {
+          "optionId": "ask_adult",
+          "label": "Melapor tenang ke guru atau orang dewasa tepercaya setelah situasi aman"
+        },
+        {
+          "optionId": "support_friend",
+          "label": "Mendampingi teman setelah suasana tenang tanpa ikut ribut"
+        }
+      ],
+      "acknowledgementMessage": "Tepat! Membantu teman tidak harus nekat sendirian — keselamatan dan dukungan orang dewasa selalu yang utama.",
+      "learningObjectives": ["LO-04", "LO-05", "LO-08"],
+      "nextNodeId": "ep01_g46_end"
+    },
+    {
+      "nodeId": "ep01_g46_end",
+      "type": "ending",
+      "activeSpeaker": "bima",
+      "heartWeather": "rainbow",
+      "assetId": "bg_school_yard",
+      "title": "Misi Tuntas! Cuaca Hati Kembali Pelangi!",
+      "summaryPoints": [
+        "Kalau ejekan diulang walau teman tidak suka, itu bukan lagi candaan biasa.",
+        "Hindari ikut tertawa atau ribut di keramaian; utamakan keselamatan lalu temani Bima.",
+        "Kalimat berani ke guru: \"Bu Sari, boleh bicara sebentar? Bima sudah sering diejek. Aku ingin minta bantuan Ibu.\""
+      ],
+      "helpExampleSentence": "Bu Sari, boleh bicara sebentar? Bima sudah sering diejek. Aku ingin minta bantuan Ibu.",
+      "rewardId": "badge_ep01_sahabat_peduli",
+      "rewardTitle": "Lencana Sahabat Peduli",
+      "learningObjectives": [
+        "LO-01",
+        "LO-02",
+        "LO-03",
+        "LO-04",
+        "LO-05",
+        "LO-08"
+      ]
+    }
+  ]
+}

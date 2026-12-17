@@ -1,0 +1,242 @@
+{
+  "episodeId": "ep03",
+  "gradeTrack": "grade_1_3",
+  "title": "Perpustakaan Sekolah",
+  "summary": "Bima diejek saat membaca pelan di perpustakaan. Anak berlatih mengenali perasaan teman dan membantu dengan cara aman.",
+  "schemaVersion": 2,
+  "contentVersion": 1,
+  "approvalStatus": "draft",
+  "startNodeId": "ep03_g13_intro",
+  "learningObjectives": [
+    "LO-01",
+    "LO-02",
+    "LO-04",
+    "LO-05"
+  ],
+  "nodes": [
+    {
+      "nodeId": "ep03_g13_intro",
+      "type": "intro",
+      "title": "Membaca di Perpustakaan Sekolah",
+      "objectiveSummary": "Mengenali perasaan teman dan membantu di perpustakaan.",
+      "speaker": "Narator",
+      "text": "Sore hari terasa hangat di perpustakaan sekolah. Cahaya matahari masuk lewat jendela besar. Di dekat rak kayu, Bu Sari sedang merapikan tumpukan buku cerita. Bima duduk di meja baca sambil membuka buku bergambar kesukaannya.",
+      "shortText": "Bima ingin membaca buku cerita di perpustakaan.",
+      "assetId": "bg_perpustakaan",
+      "nextNodeId": "ep03_g13_story_setup"
+    },
+    {
+      "nodeId": "ep03_g13_story_setup",
+      "type": "story",
+      "speaker": "Bima",
+      "text": "Bima menunjuk tiap kata dengan jarinya sambil membaca pelan agar paham isi ceritanya. Ia tersenyum senang melihat gambar pelangi di halaman buku itu. Kamu dan Lala sedang duduk memilih buku di kursi sebelah.",
+      "shortText": "Bima membaca buku bergambar dengan pelan.",
+      "assetId": "bg_perpustakaan",
+      "characters": [
+        "bima",
+        "lala"
+      ],
+      "nextNodeId": "ep03_g13_story_conflict"
+    },
+    {
+      "nodeId": "ep03_g13_story_conflict",
+      "type": "story",
+      "speaker": "Riko",
+      "text": "Tiba-tiba Riko berjalan mendekat dan tertawa pelan. \"Kok bacamu lama sekali, Bim? Seperti anak kecil saja! Sini bukunya buat aku,\" kata Riko sambil menarik buku dari depan Bima. Bima langsung terdiam dan menunduk memegang ujung meja.",
+      "shortText": "Riko mengejek Bima dan mengambil bukunya.",
+      "assetId": "bg_perpustakaan",
+      "characters": [
+        "riko",
+        "bima"
+      ],
+      "nextNodeId": "ep03_g13_emotion"
+    },
+    {
+      "nodeId": "ep03_g13_emotion",
+      "type": "emotion_sticker",
+      "prompt": "Lihat wajah Bima yang menunduk diam di meja baca. Menurutmu, perasaan apa yang sedang muncul di hati Bima?",
+      "shortText": "Bagaimana perasaan Bima saat diejek Riko?",
+      "targetCharacterId": "bima",
+      "assetId": "bg_perpustakaan",
+      "maxSelect": 2,
+      "stickers": [
+        {
+          "id": "bingung",
+          "label": "Bingung",
+          "emojiKey": "confused",
+          "isExpected": true,
+          "reactionText": "Bima bingung saat bukunya langsung diambil."
+        },
+        {
+          "id": "marah",
+          "label": "Marah",
+          "emojiKey": "angry",
+          "isExpected": true,
+          "reactionText": "Hati Bima kesal saat diejek Riko."
+        },
+        {
+          "id": "sedih",
+          "label": "Sedih",
+          "emojiKey": "sad",
+          "isExpected": true,
+          "reactionText": "Bima sedih karena ejekan melukai hatinya."
+        },
+        {
+          "id": "takut",
+          "label": "Takut",
+          "emojiKey": "scared",
+          "isExpected": false,
+          "reactionText": "Bima merasa cemas dan ragu membaca lagi."
+        }
+      ],
+      "notSure": {
+        "id": "belum_tahu",
+        "label": "Aku belum tahu",
+        "shortLabel": "Belum tahu"
+      },
+      "responses": {
+        "single": {
+          "bingung": "Kamu peka! Bima bingung mengapa bukunya diambil.",
+          "marah": "Kamu paham! Hati Bima kesal saat diejek.",
+          "sedih": "Empatimu hangat! Bima sedih saat diejek teman.",
+          "takut": "Pengamatan baik! Bima bisa cemas setelah diejek."
+        },
+        "pair": {
+          "bingung+marah": "Hebat! Bima bisa bingung sekaligus merasa kesal.",
+          "bingung+sedih": "Peka sekali! Bima sedih sekaligus merasa bingung.",
+          "bingung+takut": "Kamu teliti! Bima bingung sekaligus merasa cemas.",
+          "marah+sedih": "Hebat! Bima bisa sedih sekaligus merasa kesal.",
+          "marah+takut": "Kamu peka! Bima kesal sekaligus merasa cemas.",
+          "sedih+takut": "Empatimu kuat! Bima sedih sekaligus merasa cemas."
+        },
+        "otherPair": "Seseorang bisa merasakan dua emosi secara bersamaan.",
+        "notSure": "Tenang saja, Bima bisa sedih atau bingung."
+      },
+      "learningObjectives": [
+        "LO-02"
+      ],
+      "nextNodeId": "ep03_g13_choice"
+    },
+    {
+      "nodeId": "ep03_g13_choice",
+      "type": "choice",
+      "prompt": "Kamu dan Lala melihat kejadian itu dari kursi sebelah. Langkah aman apa yang ingin kamu pilih untuk membantu Bima?",
+      "shortText": "Bima terlihat sedih. Apa yang kamu lakukan?",
+      "assetId": "bg_perpustakaan",
+      "choices": [
+        {
+          "choiceId": "a",
+          "label": "Ajak Bima membaca buku bersama Lala",
+          "consequenceNodeId": "ep03_g13_consequence",
+          "setFlags": [
+            "bantu_teman_baca"
+          ]
+        },
+        {
+          "choiceId": "b",
+          "label": "Minta Riko mengembalikan buku dengan tenang",
+          "consequenceNodeId": "ep03_g13_consequence",
+          "setFlags": [
+            "ingatkan_riko"
+          ]
+        },
+        {
+          "choiceId": "c",
+          "label": "Panggil Bu Sari di dekat rak",
+          "consequenceNodeId": "ep03_g13_consequence",
+          "setFlags": [
+            "lapor_bu_sari"
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "ep03_g13_consequence",
+      "type": "consequence",
+      "speaker": "Narator",
+      "text": "Pilihanmu membuat suasana di meja baca kembali tenang dan hangat. Riko tampak terkejut, lalu meletakkan buku itu kembali di meja. Bima pun kembali berani tersenyum.",
+      "shortText": "Langkahmu membuat hati Bima lebih tenang.",
+      "assetId": "bg_perpustakaan",
+      "feedbackNodeId": "ep03_g13_feedback",
+      "variants": [
+        {
+          "showIf": {
+            "flag": "bantu_teman_baca",
+            "value": true
+          },
+          "text": "Kamu dan Lala menemani Bima membaca bersama."
+        },
+        {
+          "showIf": {
+            "flag": "ingatkan_riko",
+            "value": true
+          },
+          "text": "Riko terkejut lalu mengembalikan buku kepada Bima."
+        },
+        {
+          "showIf": {
+            "flag": "lapor_bu_sari",
+            "value": true
+          },
+          "text": "Bu Sari datang menenangkan suasana dengan ramah."
+        }
+      ]
+    },
+    {
+      "nodeId": "ep03_g13_feedback",
+      "type": "feedback",
+      "title": "Pesan Hangat Bu Sari",
+      "message": "Bu Sari menghampiri meja baca dengan senyum ramah. Setiap anak belajar membaca dengan kecepatan berbeda. Di perpustakaan, kita saling menghargai dan menunggu giliran dengan tenang.",
+      "shortText": "Semua anak belajar membaca dengan waktunya sendiri.",
+      "safeAction": "Temani teman, bicara tenang, atau panggil guru.",
+      "tone": "supportive",
+      "learningObjectives": [
+        "LO-04",
+        "LO-05"
+      ],
+      "nextNodeId": "ep03_g13_ending",
+      "variants": [
+        {
+          "showIf": {
+            "flag": "bantu_teman_baca",
+            "value": true
+          },
+          "text": "Bu Sari tersenyum. Menemani teman itu hangat."
+        },
+        {
+          "showIf": {
+            "flag": "ingatkan_riko",
+            "value": true
+          },
+          "text": "Bu Sari bangga. Bicara tenang itu berani."
+        },
+        {
+          "showIf": {
+            "flag": "lapor_bu_sari",
+            "value": true
+          },
+          "text": "Bu Sari tersenyum. Meminta bantuan itu aman."
+        }
+      ]
+    },
+    {
+      "nodeId": "ep03_g13_ending",
+      "type": "ending",
+      "title": "Membaca Bersama dengan Gembira",
+      "summaryPoints": [
+        "Setiap anak punya kecepatan membaca yang berbeda.",
+        "Menghargai teman membuat perpustakaan terasa nyaman.",
+        "Kita bisa menemani teman atau memanggil guru."
+      ],
+      "helpExampleSentence": "Bu Sari, Riko mengejek Bima saat membaca.",
+      "rewardId": "sticker_buku_ceria",
+      "rewardTitle": "Stiker Buku Ceria",
+      "learningObjectives": [
+        "LO-01",
+        "LO-02",
+        "LO-04",
+        "LO-05"
+      ]
+    }
+  ]
+}

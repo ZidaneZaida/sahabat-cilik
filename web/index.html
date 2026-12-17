@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <base href="$FLUTTER_BASE_HREF">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sahabat Cilik — Game cerita interaktif 100% offline untuk membantu anak SD kelas 1–6 belajar empati, mengenali perilaku yang menyakiti, dan melatih langkah aman meminta bantuan orang dewasa tepercaya.">
+  <meta name="theme-color" content="#165BAA">
+
+  <!-- iOS & PWA meta tags -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Sahabat Cilik">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <!-- Favicon lokal -->
+  <link rel="icon" href="favicon.ico">
+  <link rel="icon" type="image/png" href="favicon.png">
+
+  <title>Sahabat Cilik — Petualangan Empati Anak SD</title>
+  <link rel="manifest" href="manifest.json">
+
+  <style>
+    :root {
+      color-scheme: light;
+    }
+
+    html,
+    body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      background-color: #FFFBF2;
+      color: #16233B;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    #sc-web-loader {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      background-color: #FFFBF2;
+      box-sizing: border-box;
+    }
+
+    .sc-loader-card {
+      width: 100%;
+      max-width: 360px;
+      padding: 24px 22px;
+      background-color: #FFFFFF;
+      border: 2px solid #C5D0E0;
+      border-radius: 24px;
+      box-shadow: 0 8px 20px rgba(22, 35, 59, 0.10), 0 3px 0 rgba(217, 149, 0, 0.22);
+      text-align: left;
+      box-sizing: border-box;
+    }
+
+    .sc-loader-emblem {
+      position: relative;
+      height: 64px;
+      margin-bottom: 16px;
+      border-radius: 16px;
+      background-color: #F1F8FF;
+      overflow: hidden;
+    }
+
+    .sc-loader-sun {
+      position: absolute;
+      left: 50%;
+      top: 16px;
+      width: 34px;
+      height: 34px;
+      margin-left: -17px;
+      border-radius: 50%;
+      background-color: #FFC947;
+      box-shadow: 0 0 0 8px #FFF6DB;
+    }
+
+    .sc-loader-cloud-left,
+    .sc-loader-cloud-right {
+      position: absolute;
+      bottom: -8px;
+      height: 30px;
+      border-radius: 999px;
+      background-color: #FFFFFF;
+      border: 1.5px solid #C5D0E0;
+    }
+
+    .sc-loader-cloud-left {
+      left: 16%;
+      width: 84px;
+    }
+
+    .sc-loader-cloud-right {
+      right: 16%;
+      width: 92px;
+      background-color: #F3F6FA;
+    }
+
+    .sc-loader-eyebrow {
+      margin: 0 0 4px 0;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      color: #165BAA;
+      text-transform: uppercase;
+    }
+
+    .sc-loader-text {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 800;
+      line-height: 1.35;
+      color: #16233B;
+      animation: scPulse 1.8s ease-in-out infinite;
+    }
+
+    @keyframes scPulse {
+      0%,
+      100% {
+        opacity: 1;
+      }
+
+      50% {
+        opacity: 0.55;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .sc-loader-text {
+        animation: none;
+        opacity: 1;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div id="sc-web-loader" role="status" aria-live="polite">
+    <div class="sc-loader-card">
+      <div class="sc-loader-emblem" aria-hidden="true">
+        <div class="sc-loader-sun"></div>
+        <div class="sc-loader-cloud-left"></div>
+        <div class="sc-loader-cloud-right"></div>
+      </div>
+      <p class="sc-loader-eyebrow">Sahabat Cilik</p>
+      <p class="sc-loader-text">Menyiapkan Sahabat Cilik...</p>
+    </div>
+  </div>
+  <script>
+    window.addEventListener('flutter-first-frame', function () {
+      var loader = document.getElementById('sc-web-loader');
+      if (loader && loader.parentNode) {
+        loader.parentNode.removeChild(loader);
+      }
+    });
+  </script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+
+</html>

@@ -1,0 +1,277 @@
+{
+  "schemaVersion": 2,
+  "episodeId": "ep02",
+  "gradeTrack": "grade_1_3",
+  "title": "Taman Bermain",
+  "summary": "Belajar berbagi ayunan, memahami perasaan teman, dan menolong dengan cara aman.",
+  "contentVersion": 1,
+  "approvalStatus": "draft",
+  "startNodeId": "ep02_g13_intro",
+  "learningObjectives": [
+    "LO-01",
+    "LO-02",
+    "LO-03",
+    "LO-04",
+    "LO-05",
+    "LO-08"
+  ],
+  "nodes": [
+    {
+      "nodeId": "ep02_g13_intro",
+      "type": "intro",
+      "title": "Taman Bermain",
+      "objectiveSummary": "Belajar berbagi ayunan dan tolong teman.",
+      "speaker": "Narator",
+      "activeSpeaker": "narrator",
+      "heartWeather": "partly_sunny",
+      "text": "Jam istirahat di taman bermain! Bu Sari mengawasi dengan hangat dari bawah pohon.",
+      "shortText": "Istirahat di taman! Bu Sari mengawasi.",
+      "assetId": "bg_taman_bermain",
+      "nextNodeId": "ep02_g13_story_setup"
+    },
+    {
+      "nodeId": "ep02_g13_story_setup",
+      "type": "story",
+      "speaker": "Narator",
+      "activeSpeaker": "bima",
+      "heartWeather": "partly_sunny",
+      "text": "Riko mengayun tinggi di ayunan. Bima mendekat dan bertanya sopan ingin ikut bergantian.",
+      "shortText": "Riko main ayunan. Bima minta giliran.",
+      "assetId": "bg_taman_bermain",
+      "characters": [
+        "bima",
+        "riko",
+        "lala",
+        "bu_sari"
+      ],
+      "nextNodeId": "ep02_g13_story_conflict"
+    },
+    {
+      "nodeId": "ep02_g13_story_conflict",
+      "type": "story",
+      "speaker": "Riko",
+      "activeSpeaker": "riko",
+      "heartWeather": "rainy",
+      "text": "Riko mengejek, \"Ayunan cuma untuk anak cepat!\" Bima langsung menunduk sambil memegang tali tasnya.",
+      "shortText": "Riko mengejek Bima. Bima langsung menunduk.",
+      "assetId": "bg_taman_bermain",
+      "characters": [
+        "bima",
+        "riko",
+        "lala"
+      ],
+      "nextNodeId": "ep02_g13_emotion"
+    },
+    {
+      "nodeId": "ep02_g13_emotion",
+      "type": "emotion_sticker",
+      "prompt": "Menurutmu, apa perasaan Bima saat ini?",
+      "shortText": "Apa perasaan Bima sekarang?",
+      "targetCharacterId": "bima",
+      "activeSpeaker": "bima",
+      "heartWeather": "rainy",
+      "assetId": "bg_taman_bermain",
+      "maxSelect": 2,
+      "stickers": [
+        {
+          "id": "bingung",
+          "label": "Bingung",
+          "emojiKey": "confused",
+          "isExpected": true,
+          "reactionText": "Wajar merasa bingung saat diejek teman."
+        },
+        {
+          "id": "marah",
+          "label": "Marah",
+          "emojiKey": "sad",
+          "isExpected": true,
+          "reactionText": "Hati bisa marah saat diperlakukan kasar."
+        },
+        {
+          "id": "sedih",
+          "label": "Sedih",
+          "emojiKey": "sad",
+          "isExpected": true,
+          "reactionText": "Bima sedih karena ingin ikut bermain."
+        },
+        {
+          "id": "takut",
+          "label": "Takut",
+          "emojiKey": "confused",
+          "isExpected": true,
+          "reactionText": "Bima takut diejek lagi oleh Riko."
+        }
+      ],
+      "notSure": {
+        "id": "belum_tahu",
+        "label": "Aku belum tahu",
+        "shortLabel": "Belum tahu"
+      },
+      "responses": {
+        "single": {
+          "bingung": "Iya, Bima bingung kenapa ia diejek.",
+          "marah": "Wajar marah, semua anak ingin dihargai.",
+          "sedih": "Iya, Bima sedih dan ingin ditemani.",
+          "takut": "Wajar takut, Bima butuh rasa aman."
+        },
+        "pair": {
+          "bingung+marah": "Bima bingung sekaligus marah saat ditolak.",
+          "bingung+sedih": "Bima bingung dan sedih melihat ejekan.",
+          "bingung+takut": "Bima bingung dan takut mendekat lagi.",
+          "marah+sedih": "Bima marah sekaligus sedih di hati.",
+          "marah+takut": "Bima marah, namun juga merasa takut.",
+          "sedih+takut": "Bima sedih dan takut diejek lagi."
+        },
+        "otherPair": "Banyak perasaan bisa muncul bersama-sama.",
+        "notSure": "Tidak apa-apa, pelan-pelan kita amati Bima."
+      },
+      "learningObjectives": [
+        "LO-01",
+        "LO-02",
+        "LO-03"
+      ],
+      "nextNodeId": "ep02_g13_choice"
+    },
+    {
+      "nodeId": "ep02_g13_choice",
+      "type": "choice",
+      "speaker": "Lala",
+      "activeSpeaker": "lala",
+      "heartWeather": "cloudy",
+      "prompt": "Lala berbisik dekat perosotan. Bagaimana kita bantu Bima?",
+      "shortText": "Lala berbisik. Bagaimana bantu Bima?",
+      "assetId": "bg_taman_bermain",
+      "choices": [
+        {
+          "choiceId": "a",
+          "label": "Ajak Bima main bersama",
+          "consequenceNodeId": "ep02_g13_consequence",
+          "setFlags": [
+            "bantu_ajak"
+          ]
+        },
+        {
+          "choiceId": "b",
+          "label": "Ajak Riko main bergantian",
+          "consequenceNodeId": "ep02_g13_consequence",
+          "setFlags": [
+            "bantu_tegur"
+          ]
+        },
+        {
+          "choiceId": "c",
+          "label": "Panggil Bu Sari",
+          "consequenceNodeId": "ep02_g13_consequence",
+          "setFlags": [
+            "bantu_guru"
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "ep02_g13_consequence",
+      "type": "consequence",
+      "speaker": "Lala",
+      "activeSpeaker": "bima",
+      "heartWeather": "partly_sunny",
+      "text": "Langkah baikmu membuat suasana taman mulai hangat. Bima tersenyum lega dan Riko ikut berhenti mengejek.",
+      "shortText": "Suasana taman mulai hangat. Bima lega.",
+      "variants": [
+        {
+          "showIf": {
+            "flag": "bantu_ajak",
+            "value": true
+          },
+          "text": "Kamu dan Lala menghampiri Bima lalu mengajaknya bermain bersama. Bima tersenyum hangat karena tidak sendirian.",
+          "shortText": "Kamu ajak Bima main. Bima tersenyum."
+        },
+        {
+          "showIf": {
+            "flag": "bantu_tegur",
+            "value": true
+          },
+          "text": "Kamu bicara pelan dan ramah mengajak Riko bergantian ayunan. Riko terkejut lalu mengangguk setuju berbagi.",
+          "shortText": "Kamu ajak bergantian. Riko mau berbagi."
+        },
+        {
+          "showIf": {
+            "flag": "bantu_guru",
+            "value": true
+          },
+          "text": "Kamu memanggil Bu Sari dari bawah pohon. Bu Sari datang tenang menenangkan Bima dan mengajak Riko bicara baik-baik.",
+          "shortText": "Bu Sari datang membantu dengan tenang."
+        }
+      ],
+      "assetId": "bg_taman_bermain",
+      "feedbackNodeId": "ep02_g13_feedback"
+    },
+    {
+      "nodeId": "ep02_g13_feedback",
+      "type": "feedback",
+      "tone": "supportive",
+      "activeSpeaker": "bu_sari",
+      "heartWeather": "partly_sunny",
+      "assetId": "bg_taman_bermain",
+      "title": "Pesan Hangat Bu Sari",
+      "message": "Terima kasih sudah peduli pada teman di taman. Bermain bersama terasa jauh lebih seru saat kita saling menjaga.",
+      "shortText": "Hebat! Saling menjaga bikin main seru.",
+      "variants": [
+        {
+          "showIf": {
+            "flag": "bantu_ajak",
+            "value": true
+          },
+          "text": "Menemani Bima membuat hatinya kembali hangat. Tidak ada teman yang perlu merasa sendirian di taman.",
+          "shortText": "Menemani Bima bikin hatinya hangat lagi."
+        },
+        {
+          "showIf": {
+            "flag": "bantu_tegur",
+            "value": true
+          },
+          "text": "Mengajak bergantian dengan suara ramah membantu Riko belajar berbagi tanpa perlu bertengkar.",
+          "shortText": "Bicara ramah bantu Riko mau berbagi."
+        },
+        {
+          "showIf": {
+            "flag": "bantu_guru",
+            "value": true
+          },
+          "text": "Memanggil guru adalah langkah aman dan berani. Bu Sari selalu siap membantu semua anak bermain rukun.",
+          "shortText": "Memanggil guru adalah langkah yang aman."
+        }
+      ],
+      "safeAction": "Temani teman, ajak bergantian, atau panggil guru.",
+      "learningObjectives": [
+        "LO-04",
+        "LO-05",
+        "LO-08"
+      ],
+      "nextNodeId": "ep02_g13_ending"
+    },
+    {
+      "nodeId": "ep02_g13_ending",
+      "type": "ending",
+      "activeSpeaker": "bima",
+      "heartWeather": "rainbow",
+      "assetId": "bg_taman_bermain",
+      "title": "Ayunan Milik Bersama",
+      "summaryPoints": [
+        "Ayunan sekolah milik semua anak untuk bergantian.",
+        "Menemani teman sedih bikin hatinya hangat lagi.",
+        "Riko belajar bergantian, taman jadi ceria bersama."
+      ],
+      "helpExampleSentence": "Bu Sari, tolong bantu kami bergantian ayunan.",
+      "rewardId": "sticker_ayunan_ceria",
+      "rewardTitle": "Stiker Ayunan Ceria",
+      "learningObjectives": [
+        "LO-01",
+        "LO-02",
+        "LO-03",
+        "LO-04",
+        "LO-05",
+        "LO-08"
+      ]
+    }
+  ]
+}

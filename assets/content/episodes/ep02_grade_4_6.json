@@ -1,0 +1,262 @@
+{
+  "schemaVersion": 2,
+  "episodeId": "ep02",
+  "gradeTrack": "grade_4_6",
+  "title": "Taman Bermain",
+  "summary": "Mengenali tanda pengucilan saat pembagian tim di lapangan dan memilih langkah pembela yang aman.",
+  "contentVersion": 1,
+  "approvalStatus": "draft",
+  "startNodeId": "ep02_g46_intro",
+  "learningObjectives": [
+    "LO-01",
+    "LO-02",
+    "LO-03",
+    "LO-04",
+    "LO-05",
+    "LO-08"
+  ],
+  "nodes": [
+    {
+      "nodeId": "ep02_g46_intro",
+      "type": "intro",
+      "title": "Taman Bermain: Pembela di Lapangan",
+      "objectiveSummary": "Amati tanda pengucilan saat pembagian tim dan pilih cara aman membela teman.",
+      "speaker": "Lala",
+      "activeSpeaker": "lala",
+      "heartWeather": "partly_sunny",
+      "text": "Bel istirahat berbunyi! Anak-anak berkumpul untuk pembagian tim bola di lapangan kecil dekat taman bermain.",
+      "assetId": "bg_taman_bermain",
+      "nextNodeId": "ep02_g46_story_setup"
+    },
+    {
+      "nodeId": "ep02_g46_story_setup",
+      "type": "story",
+      "speaker": "Narator",
+      "activeSpeaker": "bima",
+      "heartWeather": "partly_sunny",
+      "text": "Bima melangkah mendekat dan bertanya sopan apakah ia boleh ikut bergabung ke dalam tim. Riko lalu melangkah maju di depan kelompok.",
+      "assetId": "bg_taman_bermain",
+      "characters": [
+        "bima",
+        "riko",
+        "lala",
+        "dito"
+      ],
+      "nextNodeId": "ep02_g46_story_conflict"
+    },
+    {
+      "nodeId": "ep02_g46_story_conflict",
+      "type": "story",
+      "speaker": "Riko",
+      "activeSpeaker": "riko",
+      "heartWeather": "rainy",
+      "text": "Riko berbisik ke teman-teman lain supaya tidak memilih Bima masuk tim. Beberapa anak mulai saling pandang dan bergeser menjauh dari Bima.",
+      "assetId": "bg_taman_bermain",
+      "characters": [
+        "bima",
+        "riko",
+        "lala",
+        "dito"
+      ],
+      "nextNodeId": "ep02_g46_clue"
+    },
+    {
+      "nodeId": "ep02_g46_clue",
+      "type": "clue_hunt",
+      "prompt": "Temukan 3 tanda pengucilan di lapangan bermain sekarang!",
+      "activeSpeaker": "lala",
+      "heartWeather": "rainy",
+      "assetId": "bg_taman_bermain",
+      "clues": [
+        {
+          "id": "clue_ekspresi_bima",
+          "label": "Ekspresi Bima murung",
+          "zoneKey": "bima_face",
+          "detailText": "Bima menunduk pelan dan kehilangan semangat saat mendengar bisikan di dekatnya."
+        },
+        {
+          "id": "clue_jarak_berdiri",
+          "label": "Jarak berdiri menjauh",
+          "zoneKey": "group_gap",
+          "detailText": "Anak-anak lain bergeser membentuk lingkaran sendiri sehingga Bima berdiri terpisah."
+        },
+        {
+          "id": "clue_tangan_gelisah",
+          "label": "Tangan Bima gelisah",
+          "zoneKey": "bima_hands",
+          "detailText": "Bima meremas ujung bajunya berulang kali karena merasa tidak diterima."
+        }
+      ],
+      "requiredCluesCount": 3,
+      "meterResultLabel": "Tanda Pengucilan Terkumpul",
+      "learningObjectives": [
+        "LO-01",
+        "LO-02",
+        "LO-03"
+      ],
+      "nextNodeId": "ep02_g46_choice"
+    },
+    {
+      "nodeId": "ep02_g46_choice",
+      "type": "choice",
+      "speaker": "Lala",
+      "activeSpeaker": "lala",
+      "heartWeather": "cloudy",
+      "prompt": "Kamu melihat Bima mulai dikucilkan saat pembagian tim. Langkah pembela mana yang kamu pilih?",
+      "assetId": "bg_taman_bermain",
+      "choices": [
+        {
+          "choiceId": "a",
+          "label": "Ajak Bima bergabung di timku",
+          "consequenceNodeId": "ep02_g46_consequence",
+          "setFlags": [
+            "upstander_ajak"
+          ]
+        },
+        {
+          "choiceId": "b",
+          "label": "Bicara tenang pada Riko agar semua ikut main",
+          "consequenceNodeId": "ep02_g46_consequence",
+          "setFlags": [
+            "upstander_tegur"
+          ]
+        },
+        {
+          "choiceId": "c",
+          "label": "Dampingi Bima lalu lapor pada Bu Sari",
+          "consequenceNodeId": "ep02_g46_consequence",
+          "setFlags": [
+            "upstander_dampingi"
+          ]
+        }
+      ]
+    },
+    {
+      "nodeId": "ep02_g46_consequence",
+      "type": "consequence",
+      "speaker": "Lala",
+      "activeSpeaker": "bima",
+      "heartWeather": "partly_sunny",
+      "text": "Keberanianmu membela dengan cara aman mencairkan suasana lapangan. Bima merasa dihargai kembali dan Riko ikut belajar bermain secara adil.",
+      "variants": [
+        {
+          "showIf": {
+            "flag": "upstander_ajak",
+            "value": true
+          },
+          "text": "Kamu langsung mengulurkan tangan dan mengajak Bima masuk ke timmu. Bima tersenyum lega, dan teman lain pun ikut menyambutnya."
+        },
+        {
+          "showIf": {
+            "flag": "upstander_tegur",
+            "value": true
+          },
+          "text": "Kamu berbicara tenang pada Riko bahwa lapangan jauh lebih seru kalau semua teman ikut bermain. Riko terkejut sejenak, lalu mengangguk membuka tempat untuk Bima."
+        },
+        {
+          "showIf": {
+            "flag": "upstander_dampingi",
+            "value": true
+          },
+          "text": "Kamu mendampingi Bima terlebih dahulu lalu melapor tenang kepada Bu Sari. Bu Sari membantu menata pembagian tim yang adil sehingga semua anak, termasuk Riko dan Bima, bisa bermain bersama."
+        }
+      ],
+      "assetId": "bg_taman_bermain",
+      "feedbackNodeId": "ep02_g46_feedback"
+    },
+    {
+      "nodeId": "ep02_g46_feedback",
+      "type": "feedback",
+      "tone": "reflective",
+      "activeSpeaker": "lala",
+      "heartWeather": "partly_sunny",
+      "assetId": "bg_taman_bermain",
+      "title": "Kekuatan Suara Pembela",
+      "message": "Pengucilan sering terjadi diam-diam, tetapi satu langkah pembela yang tenang bisa mengubah suasana bagi seluruh kelompok.",
+      "variants": [
+        {
+          "showIf": {
+            "flag": "upstander_ajak",
+            "value": true
+          },
+          "text": "Mengajak teman yang tersisih masuk ke timmu memutus pengucilan secara langsung tanpa memperkeruh suasana."
+        },
+        {
+          "showIf": {
+            "flag": "upstander_tegur",
+            "value": true
+          },
+          "text": "Menyampaikan pendapat secara tenang membantu Riko menyadari bahwa kerja sama tim lebih berharga daripada mengejek atau menyisihkan teman."
+        },
+        {
+          "showIf": {
+            "flag": "upstander_dampingi",
+            "value": true
+          },
+          "text": "Mendampingi teman dan melibatkan guru adalah strategi aman agar semua pihak didengar secara adil."
+        }
+      ],
+      "safeAction": "Ajak teman bergabung, bicara tenang tanpa mempermalukan, atau libatkan guru.",
+      "learningObjectives": [
+        "LO-04",
+        "LO-05",
+        "LO-08"
+      ],
+      "nextNodeId": "ep02_g46_reflection"
+    },
+    {
+      "nodeId": "ep02_g46_reflection",
+      "type": "reflection",
+      "activeSpeaker": "bu_sari",
+      "heartWeather": "rainbow",
+      "assetId": "bg_taman_bermain",
+      "prompt": "Langkah pembela mana yang ingin kamu bawa saat bermain bersama teman di sekolah?",
+      "required": true,
+      "options": [
+        {
+          "optionId": "ref_ajak_gabung",
+          "label": "Mengajak teman yang tersisih agar ikut bermain bersama"
+        },
+        {
+          "optionId": "ref_henti_gosip",
+          "label": "Tidak ikut berbisik pengucilan dan bicara tenang pada teman"
+        },
+        {
+          "optionId": "ref_dampingi_guru",
+          "label": "Mendampingi teman dan meminta bantuan guru saat diperlukan"
+        }
+      ],
+      "acknowledgementMessage": "Pilihan refleksimu penuh kepedulian! Suara pembela yang tenang membantu semua teman merasa aman dan diterima.",
+      "learningObjectives": [
+        "LO-04",
+        "LO-05",
+        "LO-08"
+      ],
+      "nextNodeId": "ep02_g46_ending"
+    },
+    {
+      "nodeId": "ep02_g46_ending",
+      "type": "ending",
+      "activeSpeaker": "bima",
+      "heartWeather": "rainbow",
+      "assetId": "bg_taman_bermain",
+      "title": "Pembela di Lapangan Bola",
+      "summaryPoints": [
+        "Menyisihkan teman diam-diam saat bermain adalah bentuk pengucilan yang menyakiti hati.",
+        "Satu langkah pembela yang tenang bisa mengubah suasana dan membantu Riko belajar bermain adil.",
+        "Kamu selalu bisa mengajak teman bergabung, bicara baik-baik, atau meminta bantuan Bu Sari."
+      ],
+      "helpExampleSentence": "Bu Sari, Bima sedang disisihkan saat pembagian tim. Kami ingin minta bantuan Ibu.",
+      "rewardId": "sticker_bola_kebersamaan",
+      "rewardTitle": "Stiker Bola Kebersamaan",
+      "learningObjectives": [
+        "LO-01",
+        "LO-02",
+        "LO-03",
+        "LO-04",
+        "LO-05",
+        "LO-08"
+      ]
+    }
+  ]
+}

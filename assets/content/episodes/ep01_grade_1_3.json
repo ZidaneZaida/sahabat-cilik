@@ -1,0 +1,259 @@
+{
+  "episodeId": "ep01",
+  "gradeTrack": "grade_1_3",
+  "title": "Apa yang Terjadi pada Bima?",
+  "summary": "Belajar melihat perasaan teman dan memilih cara aman untuk membantu Bima.",
+  "contentVersion": 2,
+  "approvalStatus": "review",
+  "startNodeId": "ep01_g13_intro",
+  "learningObjectives": [
+    "LO-01",
+    "LO-02",
+    "LO-03",
+    "LO-04",
+    "LO-05",
+    "LO-08"
+  ],
+  "nodes": [
+    {
+      "nodeId": "ep01_g13_intro",
+      "type": "intro",
+      "title": "Apa yang Terjadi pada Bima?",
+      "objectiveSummary": "Kenali perasaan teman dan bantu Bima dengan cara aman.",
+      "speaker": "Narator",
+      "activeSpeaker": "narrator",
+      "heartWeather": "partly_sunny",
+      "text": "Ayo temani Bima di halaman sekolah!",
+      "assetId": "bg_school_yard",
+      "nextNodeId": "ep01_g13_sc01"
+    },
+    {
+      "nodeId": "ep01_g13_sc01",
+      "type": "story",
+      "speaker": "Narator",
+      "activeSpeaker": "bima",
+      "heartWeather": "rainy",
+      "text": "Riko mengejek Bima dengan julukan tidak enak. Bima menunduk, hujan rintik turun di hatinya.",
+      "assetId": "bg_school_yard",
+      "characters": ["bima", "riko", "lala"],
+      "nextNodeId": "ep01_g13_es01"
+    },
+    {
+      "nodeId": "ep01_g13_es01",
+      "type": "emotion_sticker",
+      "prompt": "Bagaimana hati Bima?",
+      "targetCharacterId": "bima",
+      "activeSpeaker": "bima",
+      "heartWeather": "rainy",
+      "assetId": "bg_school_yard",
+      "stickers": [
+        {
+          "id": "senang",
+          "label": "Senang",
+          "emojiKey": "happy",
+          "isExpected": false,
+          "reactionText": "Coba lihat Bima lagi, ya. Bima tidak tersenyum dan menunduk pelan."
+        },
+        {
+          "id": "sedih",
+          "label": "Sedih",
+          "emojiKey": "sad",
+          "isExpected": true,
+          "reactionText": "Iya! Bima sedih. Bercanda itu kalau semua ikut senang."
+        },
+        {
+          "id": "bingung",
+          "label": "Bingung",
+          "emojiKey": "confused",
+          "isExpected": false,
+          "reactionText": "Hampir pas! Lihat wajah Bima yang sedih dan menunduk, yuk coba stiker lain."
+        }
+      ],
+      "learningObjectives": ["LO-01", "LO-02", "LO-03"],
+      "nextNodeId": "ep01_g13_sc02"
+    },
+    {
+      "nodeId": "ep01_g13_sc02",
+      "type": "story",
+      "speaker": "Lala",
+      "activeSpeaker": "lala",
+      "heartWeather": "cloudy",
+      "text": "Besoknya Riko mengejek lagi. Dito ragu-ragu. Lala mengajakmu bantu Bima.",
+      "assetId": "bg_school_corridor",
+      "characters": ["bima", "riko", "dito", "lala"],
+      "nextNodeId": "ep01_g13_ch01"
+    },
+    {
+      "nodeId": "ep01_g13_ch01",
+      "type": "choice",
+      "speaker": "Lala",
+      "activeSpeaker": "lala",
+      "heartWeather": "cloudy",
+      "prompt": "Ayo bantu Bima! Kamu pilih yang mana?",
+      "assetId": "bg_school_corridor",
+      "choices": [
+        {
+          "choiceId": "a",
+          "label": "Ikut ketawa",
+          "consequenceNodeId": "ep01_g13_con01_a"
+        },
+        {
+          "choiceId": "b",
+          "label": "Temani Bima saat aman",
+          "consequenceNodeId": "ep01_g13_con01_b"
+        },
+        {
+          "choiceId": "c",
+          "label": "Beri tahu Bu Sari",
+          "consequenceNodeId": "ep01_g13_con01_c"
+        }
+      ]
+    },
+    {
+      "nodeId": "ep01_g13_con01_a",
+      "type": "consequence",
+      "speaker": "Lala",
+      "activeSpeaker": "bima",
+      "heartWeather": "rainy",
+      "text": "Bima makin sedih dan menunduk. Lala berbisik, \"Jangan ikut ketawa, ya.\"",
+      "assetId": "bg_school_corridor",
+      "feedbackNodeId": "ep01_g13_fb01_a"
+    },
+    {
+      "nodeId": "ep01_g13_fb01_a",
+      "type": "feedback",
+      "tone": "reflective",
+      "isIntentionalRewind": true,
+      "allowCycle": true,
+      "activeSpeaker": "lala",
+      "heartWeather": "rainy",
+      "assetId": "bg_school_corridor",
+      "title": "Yuk Coba Cara Baik!",
+      "message": "Yah, Bima makin sedih. Yuk putar ulang dan coba cara baik!",
+      "safeAction": "Jangan ikut ketawa saat teman diejek. Pilih menemani atau beri tahu guru.",
+      "learningObjectives": ["LO-04", "LO-08"],
+      "nextNodeId": "ep01_g13_ch01"
+    },
+    {
+      "nodeId": "ep01_g13_con01_b",
+      "type": "consequence",
+      "speaker": "Lala",
+      "activeSpeaker": "bima",
+      "heartWeather": "partly_sunny",
+      "text": "Kamu dan Lala duduk di dekat Bima. Bima mulai tersenyum kecil!",
+      "assetId": "bg_school_corridor",
+      "feedbackNodeId": "ep01_g13_fb01_b"
+    },
+    {
+      "nodeId": "ep01_g13_fb01_b",
+      "type": "feedback",
+      "tone": "supportive",
+      "activeSpeaker": "lala",
+      "heartWeather": "partly_sunny",
+      "assetId": "bg_school_corridor",
+      "title": "Hebat! Kamu Peduli!",
+      "message": "Hebat! Bima jadi tidak sendirian. Yuk beri tahu Bu Sari juga!",
+      "safeAction": "Temani teman saat aman, lalu ceritakan ke guru.",
+      "learningObjectives": ["LO-04", "LO-08"],
+      "nextNodeId": "ep01_g13_sb01"
+    },
+    {
+      "nodeId": "ep01_g13_con01_c",
+      "type": "consequence",
+      "speaker": "Bu Sari",
+      "activeSpeaker": "bu_sari",
+      "heartWeather": "partly_sunny",
+      "text": "Kamu dan Lala berjalan tenang ke Ruang Guru untuk menemui Bu Sari.",
+      "assetId": "bg_teacher_room",
+      "feedbackNodeId": "ep01_g13_fb01_c"
+    },
+    {
+      "nodeId": "ep01_g13_fb01_c",
+      "type": "feedback",
+      "tone": "supportive",
+      "activeSpeaker": "bu_sari",
+      "heartWeather": "partly_sunny",
+      "assetId": "bg_teacher_room",
+      "title": "Berani dan Aman!",
+      "message": "Berani sekali! Ayo kita bicara ke Bu Sari.",
+      "safeAction": "Beri tahu guru atau orang tua saat teman terus diejek.",
+      "learningObjectives": ["LO-04", "LO-05", "LO-08"],
+      "nextNodeId": "ep01_g13_sb01"
+    },
+    {
+      "nodeId": "ep01_g13_sb01",
+      "type": "sentence_builder",
+      "prompt": "Rakit kalimat berani untuk bicara ke Bu Sari!",
+      "targetCharacterId": "bu_sari",
+      "activeSpeaker": "bu_sari",
+      "heartWeather": "partly_sunny",
+      "assetId": "bg_teacher_room",
+      "blocks": [
+        {
+          "id": "blk_1",
+          "text": "Bu Sari, tolong",
+          "orderIndex": 0
+        },
+        {
+          "id": "blk_2",
+          "text": "Bima diejek Riko",
+          "orderIndex": 1
+        }
+      ],
+      "completedSentence": "Bu Sari, tolong. Bima diejek Riko.",
+      "adultReply": "Terima kasih sudah berani cerita! Ibu akan bantu Bima dan bicara baik-baik dengan Riko.",
+      "learningObjectives": ["LO-05", "LO-08"],
+      "nextNodeId": "ep01_g13_ref01"
+    },
+    {
+      "nodeId": "ep01_g13_ref01",
+      "type": "reflection",
+      "activeSpeaker": "bu_sari",
+      "heartWeather": "rainbow",
+      "assetId": "bg_teacher_room",
+      "prompt": "Kalau teman terus diejek, siapa orang dewasa yang bisa kamu beri tahu?",
+      "required": true,
+      "options": [
+        {
+          "optionId": "guru",
+          "label": "Guru"
+        },
+        {
+          "optionId": "orang_tua",
+          "label": "Orang Tua"
+        },
+        {
+          "optionId": "dewasa_sekolah",
+          "label": "Orang dewasa tepercaya di sekolah"
+        }
+      ],
+      "acknowledgementMessage": "Benar sekali! Guru, orang tua, dan orang dewasa tepercaya selalu siap membantumu.",
+      "learningObjectives": ["LO-05", "LO-08"],
+      "nextNodeId": "ep01_g13_end"
+    },
+    {
+      "nodeId": "ep01_g13_end",
+      "type": "ending",
+      "activeSpeaker": "bima",
+      "heartWeather": "rainbow",
+      "assetId": "bg_school_yard",
+      "title": "Hore! Hati Bima Cerah Lagi!",
+      "summaryPoints": [
+        "Bercanda yang baik membuat semua senang; kalau ejekan diulang walau teman sedih, itu menyakiti.",
+        "Jangan ikut ketawa saat teman diejek, yuk temani Bima saat suasana aman.",
+        "Berani cerita ke Bu Sari: \"Bu Sari, tolong. Bima diejek Riko.\""
+      ],
+      "helpExampleSentence": "Bu Sari, tolong. Bima diejek Riko.",
+      "rewardId": "badge_ep01_sahabat_peduli",
+      "rewardTitle": "Lencana Sahabat Peduli",
+      "learningObjectives": [
+        "LO-01",
+        "LO-02",
+        "LO-03",
+        "LO-04",
+        "LO-05",
+        "LO-08"
+      ]
+    }
+  ]
+}
